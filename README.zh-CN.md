@@ -91,27 +91,25 @@ X Suite 将质量管理的方法带到 AI 代码工程：通过 **XMi、XDev、X
 
 | 组件 | 版本 | 下载与说明 |
 | --- | --- | --- |
-| XMi | **0.1.4** | [仓库](https://github.com/NUVANU/XMi) · [最新源码 ZIP](https://github.com/NUVANU/XMi/archive/refs/heads/main.zip) · [更新说明](https://github.com/NUVANU/XMi/blob/main/docs/public/UPDATE-20261125.md) · [旧版 v0.1.3 Release](https://github.com/NUVANU/XMi/releases/tag/v0.1.3) |
-| XDev | **0.1.6** | [仓库](https://github.com/NUVANU/XDev) · [源码 ZIP](https://github.com/NUVANU/XDev/archive/refs/heads/main.zip) · [更新说明](https://github.com/NUVANU/XDev/blob/main/docs/PUBLIC-UPDATE-20261125.md) |
-| XMem | **0.1.2** | [仓库](https://github.com/NUVANU/XMem) · [源码 ZIP](https://github.com/NUVANU/XMem/archive/refs/heads/main.zip) · [更新说明](https://github.com/NUVANU/XMem/blob/main/docs/PUBLIC-UPDATE-20261115.md) |
+| XMi | **0.1.5** | [仓库](https://github.com/NUVANU/XMi) · [最新源码 ZIP](https://github.com/NUVANU/XMi/archive/refs/heads/main.zip) · [更新说明](https://github.com/NUVANU/XMi/blob/main/docs/public/UPDATE-20261203.md) · [旧版 v0.1.3 Release](https://github.com/NUVANU/XMi/releases/tag/v0.1.3) |
+| XDev | **0.1.7** | [仓库](https://github.com/NUVANU/XDev) · [最新源码 ZIP](https://github.com/NUVANU/XDev/archive/refs/heads/main.zip) · [更新说明](https://github.com/NUVANU/XDev/blob/main/docs/PUBLIC-UPDATE-20261203.md) |
+| XMem | **0.1.3** | [仓库](https://github.com/NUVANU/XMem) · [最新源码 ZIP](https://github.com/NUVANU/XMem/archive/refs/heads/main.zip) · [更新说明](https://github.com/NUVANU/XMem/blob/main/docs/PUBLIC-UPDATE-20261203.md) |
 
-按 **[安装指南](https://github.com/NUVANU/X-Suite/blob/main/INSTALL.md)** 开始，当前说明以 Windows/Codex 本地路径为主。三者 main ZIP 均随提交变化，复现时请记录 commit。XMi 固定 v0.1.3 发行包是旧版，不含 0.1.4 更新；本次仅更新源码与说明，发行附件保持原样。
+按 **[安装指南](https://github.com/NUVANU/X-Suite/blob/main/INSTALL.md)** 开始，当前说明以 Windows/Codex 本地路径为主。三者 main ZIP 均随提交变化，复现时请记录 commit。XMi 固定 v0.1.3 发行包是旧版，不含 0.1.5 更新；本次仅更新源码与说明，发行附件保持原样。
 
 安装并核对配置后，可以这样向 Agent 提出任务：
 
 > 请按已确认的需求开发。在关键节点用 XDev 核对范围与交付依据；通过已配置的 XMem 查找适用历史并保存关键记录。最后说明这次改了什么、实际验证了什么、还有什么未验证。
 
-## XMi 0.1.4：收尾与正式评审依据
+## 本次主线更新
 
-原生收尾入口集中处理待决选择与就绪检查，编号文档页面与绑定短回复减少重复导航。正式评审材料保留完整原文与锚点，回执核对冻结版本和必需发现项；受支持的 Windows 启动、恢复路径需要可信配置和相应授权。压缩钩子可保存项目上下文，可选 XMem 路由保存检查点，原始产品模型仍归 XMi。
+**XMem 0.1.3：一套记忆流程，两个使用入口。** 宿主按 XMem 返回的版本化指引筛选值得复用的决定、约束和经验；XDev 提供实际任务、模块、角色与允许共享的来源。稳定公开事件沿用原记忆键和回执，独立事件、更正与未知结果分别处理。重要性筛选由宿主与模型执行，不是数据库自动判断。
 
-正式评审可能使用所配置的 Codex 模型与额度，插件安装不等于私有材料提交授权。缺少证据或仍有阻塞时保留未就绪状态。详见[更新、兼容与隐私边界](https://github.com/NUVANU/XMi/blob/main/docs/public/UPDATE-20261125.md)。旧 v0.1.3 固定安装包继续可用，但不包含本次源码更新。
+**XDev 0.1.7：在验收时读回原始 QA。** 可选的 Windows Codex 本机路径核对独立 verifier 的原命令、退出、候选前后摘要和最终判定；另保留外部签名 QA 与内置 Node runner。新增只读开工/继续提醒，修复首次双装启动路径；既有范围、独立 Review、实际 QA、权限、Goal 与项目内布局继续适用。
 
-## XDev 0.1.6：可选里程碑 Goal
+**XMi 0.1.5：接续通用收尾与评审。** 更新授权范围内的规格收尾、正式评审恢复、版本绑定的增量覆盖和原确认类型纠正。公开版排除私有项目定点修复、真实会话定位和相关回放，不包含 XMi2。已有私有项目环境继续使用原已验证运行版。
 
-主统筹可为当前已确认、已授权的里程碑提供一次 Codex 原生 Goal 选择。创建前核对项目、版本、验收项和已有 Goal；未回复、选择“稍后”或能力缺失都不创建，正常授权工作继续。Goal 接续宿主生命周期，不替代独立 Review、实际 QA、范围、预算或截止。
-
-保留 0.1.5 的项目内任务数据布局及外置布局限制。详见[更新与验证范围](https://github.com/NUVANU/XDev/blob/main/docs/PUBLIC-UPDATE-20261125.md)。本次源码同步不代表新三件套组合、真实 Goal 长任务或压缩后采用已经联合验收。
+完整边界与验证见各组件更新说明。组件源码测试、特定宿主场景验证与新版三件套整体端到端验收分别记录。本次不新增 Release，XMi v0.1.3 固定附件仍为旧版。
 
 ## 当前进展与后续方向
 

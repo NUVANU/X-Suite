@@ -91,27 +91,25 @@ Hashes check content consistency; they do not independently prove a conclusion i
 
 | Component | Version | Download / documentation |
 | --- | --- | --- |
-| XMi | **0.1.4** | [Source](https://github.com/NUVANU/XMi) · [Latest source ZIP](https://github.com/NUVANU/XMi/archive/refs/heads/main.zip) · [Update note](https://github.com/NUVANU/XMi/blob/main/docs/public/UPDATE-20261125.md) · [Older v0.1.3 Release](https://github.com/NUVANU/XMi/releases/tag/v0.1.3) |
-| XDev | **0.1.6** | [Source](https://github.com/NUVANU/XDev) · [Source ZIP](https://github.com/NUVANU/XDev/archive/refs/heads/main.zip) · [Update note](https://github.com/NUVANU/XDev/blob/main/docs/PUBLIC-UPDATE-20261125.md) |
-| XMem | **0.1.2** | [Source](https://github.com/NUVANU/XMem) · [Source ZIP](https://github.com/NUVANU/XMem/archive/refs/heads/main.zip) · [Update note](https://github.com/NUVANU/XMem/blob/main/docs/PUBLIC-UPDATE-20261115.md) |
+| XMi | **0.1.5** | [Source](https://github.com/NUVANU/XMi) · [Latest source ZIP](https://github.com/NUVANU/XMi/archive/refs/heads/main.zip) · [Update note](https://github.com/NUVANU/XMi/blob/main/docs/public/UPDATE-20261203.md) · [Older v0.1.3 Release](https://github.com/NUVANU/XMi/releases/tag/v0.1.3) |
+| XDev | **0.1.7** | [Source](https://github.com/NUVANU/XDev) · [Latest source ZIP](https://github.com/NUVANU/XDev/archive/refs/heads/main.zip) · [Update note](https://github.com/NUVANU/XDev/blob/main/docs/PUBLIC-UPDATE-20261203.md) |
+| XMem | **0.1.3** | [Source](https://github.com/NUVANU/XMem) · [Latest source ZIP](https://github.com/NUVANU/XMem/archive/refs/heads/main.zip) · [Update note](https://github.com/NUVANU/XMem/blob/main/docs/PUBLIC-UPDATE-20261203.md) |
 
-Start with the **[installation guide](https://github.com/NUVANU/X-Suite/blob/main/INSTALL.md)**. The documented local path focuses on Windows/Codex. All main ZIPs change with the branch; record the commit for reproduction. The fixed XMi v0.1.3 assets are older and do not contain 0.1.4. This sync updates source and documentation; existing Release attachments remain unchanged. Release notes retain known issues and compatibility boundaries.
+Start with the **[installation guide](https://github.com/NUVANU/X-Suite/blob/main/INSTALL.md)**. The documented local path focuses on Windows/Codex. All main ZIPs change with the branch; record the commit for reproduction. The fixed XMi v0.1.3 assets are older and do not contain 0.1.5. This sync updates source and documentation; existing Release attachments remain unchanged. Release notes retain known issues and compatibility boundaries.
 
 After installation and configuration checks, ask your agent:
 
 > Develop the confirmed requirements. Use XDev at key stages to check scope and delivery evidence. Retrieve applicable history and save key records through configured XMem. Finish by explaining what changed, what was actually verified, and what remains unverified.
 
-## XMi 0.1.4: finalization and formal-review evidence
+## Current mainline updates
 
-Native finalization combines outstanding choices and readiness checks; numbered pages and bound short replies reduce repeated navigation. Formal-review material retains full text and source anchors; receipts are checked against the frozen version and required findings. The supported Windows launch/recovery path needs trusted configuration and appropriate authorization. Compaction hooks can retain project context, with optional XMem checkpoints; XMi retains its authoritative product model.
+**XMem 0.1.3: one memory workflow, two entry points.** The host follows XMem's versioned instructions to select useful decisions, constraints and lessons. XDev supplies the actual task, module, role and permitted sources. Stable public events retain their original key/receipt; independent events, corrections and unknown outcomes keep their separate handling. The host/model selects importance; the database does not classify it autonomously.
 
-Formal review may use the configured Codex model and quota. Installing the plugin does not authorize submission of private material. Missing evidence and unresolved blockers remain explicit. See [compatibility, privacy and validation](https://github.com/NUVANU/XMi/blob/main/docs/public/UPDATE-20261125.md). Older fixed v0.1.3 installers remain available without this update.
+**XDev 0.1.7: inspect original QA at acceptance.** The optional local Windows Codex path checks an independent verifier's original commands, exits, before/after candidate hashes and final verdict. Signed external QA and the existing Node runner remain. Read-only entry/resume reminders and a first-install startup fix retain scope, non-author Review, actual QA, permissions, Goal and project-local layout boundaries.
 
-## XDev 0.1.6: optional milestone Goal
+**XMi 0.1.5: continue generic closeout and review.** Update authorized specification closeout, formal-review recovery, version-bound incremental coverage and original-confirmation type corrections. The public edition excludes private-project repairs, real conversation locators and their replays; XMi2 is not included. Existing private-project environments retain their qualified runtime.
 
-The main coordinator can offer Codex's native Goal for the current confirmed, authorized milestone. Before creation it checks project, version, acceptance criteria and existing Goal state. An unanswered option, Later selection or missing capability creates nothing; ordinary authorized work continues. Goal serves host lifecycle and does not replace non-author Review, actual QA, scope, budget or deadlines.
-
-The 0.1.5 project-local layout and external-layout restrictions remain. See [the update and verification scope](https://github.com/NUVANU/XDev/blob/main/docs/PUBLIC-UPDATE-20261125.md). This source sync does not establish joint acceptance of the new combination, real long-running Goal use or correct adoption after compaction.
+See each component's update note for scope and evidence. Source tests, bounded host validation and end-to-end acceptance of a new combination are separate claims. This sync creates no new Release; fixed XMi v0.1.3 assets remain older downloads.
 
 ## Current progress and direction
 
